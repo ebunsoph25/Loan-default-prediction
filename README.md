@@ -4,7 +4,7 @@ This is a project work on which I was to develop and evaluate a machine learning
 The datasets used include:
 Data 1: [https://raw.githubusercontent.com/Oyeniran20/axia_cohort_8/refs/heads/main/trainperf.csv](
 Data 2: [https://raw.githubusercontent.com/Oyeniran20/axia_cohort_8/refs/heads/main/traindemographics.csv]
-Data 3: [[https://raw.githubusercontent.com/Oyeniran20/axia_cohort_8/refs/heads/main/trainprevloans.csv]
+Data 3: [https://raw.githubusercontent.com/Oyeniran20/axia_cohort_8/refs/heads/main/trainprevloans.csv]
 
 Links to deliverables
 
