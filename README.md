@@ -6,4 +6,4 @@ Links to deliverables
 -Google colab: [https://github.com/ebunsoph25/Loan-default-prediction/blob/main/LOAN_PREDICTION_PROJECT.ipynb]
 
 
-Medium article: [https://medium.com/@ebun.s.oladapo/predicting-loan-default-risk-with-machine-learning-0f7f4c94a11a]
+-Medium article: [https://medium.com/@ebun.s.oladapo/predicting-loan-default-risk-with-machine-learning-0f7f4c94a11a]
